@@ -1,6 +1,6 @@
 # The Wizarding Bookshop
 
-A server-rendered, Harry Potter-inspired bookstore catalog built for a PHP fundamentals activity. Book cards come from a multidimensional associative array; PHP formats prices, calculates inventory value, and displays stock badges.
+A simple Harry Potter book shop catalog built for a PHP fundamentals activity. Book cards come from a multidimensional associative array; PHP formats prices, calculates inventory value, and displays stock badges.
 
 ## Run locally
 
