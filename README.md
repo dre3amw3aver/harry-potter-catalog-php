@@ -21,8 +21,13 @@ With XAMPP, place the folder in `htdocs` and visit `http://localhost/harry-potte
 - `index.php` — book data, formatting and summary functions, dynamic catalog rendering
 - `partials/header.php` and `partials/footer.php` — shared layout loaded with `require`
 - `assets/style.css` — responsive custom styling
+- `docs/` — static HTML and CSS copy for GitHub Pages
 
 The page uses original book descriptions and CSS-generated artwork; no images or JavaScript libraries are required.
+
+## GitHub Pages
+
+GitHub Pages serves static files and does not execute PHP. The `docs/` folder contains the generated HTML version, while the PHP source remains available for running locally. In the repository settings, choose **Pages → Deploy from a branch → `main` → `/docs`**, then save. The site will be available at <https://dre3amw3aver.github.io/harry-potter-catalog/>.
 
 ## Assignment screenshots
 
