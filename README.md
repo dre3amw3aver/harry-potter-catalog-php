@@ -14,7 +14,7 @@ A server-rendered, Harry Potter-inspired bookstore catalog built for a PHP funda
 
 4. Visit <http://localhost:8000>.
 
-With XAMPP, place the folder in `htdocs` and visit `http://localhost/harry-potter-catalog/`.
+With XAMPP, place the folder in `htdocs` and visit `http://localhost/harry-potter-catalog-php/`.
 
 ## Project files
 
@@ -27,7 +27,7 @@ The page uses original book descriptions and CSS-generated artwork; no images or
 
 ## GitHub Pages
 
-GitHub Pages serves static files and does not execute PHP. The `docs/` folder contains the generated HTML version, while the PHP source remains available for running locally. In the repository settings, choose **Pages → Deploy from a branch → `main` → `/docs`**, then save. The site will be available at <https://dre3amw3aver.github.io/harry-potter-catalog/>.
+GitHub Pages serves static files and does not execute PHP. The `docs/` folder contains the generated HTML version, while the PHP source remains available for running locally. GitHub Pages is configured to deploy from the `main` branch's `/docs` folder. The site will be available at <https://dre3amw3aver.github.io/harry-potter-catalog-php/>.
 
 ## Assignment screenshots
 
