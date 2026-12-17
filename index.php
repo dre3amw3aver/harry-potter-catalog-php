@@ -2,13 +2,13 @@
 $pageTitle = 'Harry Potter Books for Sale';
 
 $products = [
-    ['name' => "Harry Potter and the Sorcerer's Stone", 'price' => 550, 'stock' => 12],
-    ['name' => 'Harry Potter and the Chamber of Secrets', 'price' => 575, 'stock' => 8],
-    ['name' => 'Harry Potter and the Prisoner of Azkaban', 'price' => 600, 'stock' => 5],
-    ['name' => 'Harry Potter and the Goblet of Fire', 'price' => 650, 'stock' => 9],
-    ['name' => 'Harry Potter and the Order of the Phoenix', 'price' => 700, 'stock' => 0],
-    ['name' => 'Harry Potter and the Half-Blood Prince', 'price' => 675, 'stock' => 6],
-    ['name' => 'Harry Potter and the Deathly Hallows', 'price' => 725, 'stock' => 11],
+    ['name' => "Harry Potter and the Sorcerer's Stone", 'cover' => 'assets/covers/book-1.svg', 'price' => 550, 'stock' => 12],
+    ['name' => 'Harry Potter and the Chamber of Secrets', 'cover' => 'assets/covers/book-2.svg', 'price' => 575, 'stock' => 8],
+    ['name' => 'Harry Potter and the Prisoner of Azkaban', 'cover' => 'assets/covers/book-3.svg', 'price' => 600, 'stock' => 5],
+    ['name' => 'Harry Potter and the Goblet of Fire', 'cover' => 'assets/covers/book-4.svg', 'price' => 650, 'stock' => 9],
+    ['name' => 'Harry Potter and the Order of the Phoenix', 'cover' => 'assets/covers/book-5.svg', 'price' => 700, 'stock' => 0],
+    ['name' => 'Harry Potter and the Half-Blood Prince', 'cover' => 'assets/covers/book-6.svg', 'price' => 675, 'stock' => 6],
+    ['name' => 'Harry Potter and the Deathly Hallows', 'cover' => 'assets/covers/book-7.svg', 'price' => 725, 'stock' => 11],
 ];
 
 function formatPrice(float|int $amount): string
@@ -59,10 +59,11 @@ require __DIR__ . '/partials/header.php';
                 <?php endif; ?>
 
                 <article class="book-card">
-                    <div class="book-cover" aria-hidden="true">
-                        <span>HARRY POTTER</span>
-                        <strong><?= $index + 1 ?></strong>
-                    </div>
+                    <img
+                        class="book-image"
+                        src="<?= htmlspecialchars($product['cover'], ENT_QUOTES, 'UTF-8') ?>"
+                        alt="Original illustrated cover for book <?= $index + 1 ?>"
+                    >
                     <div class="book-details">
                         <h3><?= htmlspecialchars($product['name'], ENT_QUOTES, 'UTF-8') ?></h3>
                         <span class="stock-badge <?= $stockClass ?>"><?= $availability ?></span>

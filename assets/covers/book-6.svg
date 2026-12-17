@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
+  <rect width="240" height="320" fill="#28585a"/>
+  <rect x="12" y="12" width="216" height="296" rx="4" fill="none" stroke="#dfc77f" stroke-width="2"/>
+  <path d="M91 125h58l-6 88c-1 14-9 22-23 22s-22-8-23-22z" fill="#d8e6d9"/>
+  <path d="M103 125v-22c0-17 34-17 34 0v22m-44 24h48" fill="none" stroke="#dfc77f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M113 176c7-8 18-3 19 5 1 11-11 20-11 20s-13-9-12-20c0-2 1-4 4-5z" fill="#60a08d"/>
+  <circle cx="67" cy="84" r="3" fill="#fff0b7"/><circle cx="174" cy="91" r="4" fill="#fff0b7"/><circle cx="161" cy="230" r="3" fill="#fff0b7"/>
+  <text x="120" y="49" fill="#fff9e8" font-family="Georgia,serif" font-size="15" letter-spacing="3" text-anchor="middle">BOOK SIX</text>
+  <text x="120" y="270" fill="#fff9e8" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" text-anchor="middle">A HIDDEN HISTORY</text>
+</svg>

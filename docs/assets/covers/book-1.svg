@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
+  <rect width="240" height="320" fill="#243f58"/>
+  <rect x="12" y="12" width="216" height="296" rx="4" fill="none" stroke="#e4c978" stroke-width="2"/>
+  <circle cx="120" cy="142" r="52" fill="#e4c978" opacity=".16"/>
+  <path d="m120 92 12 34 36 1-28 21 10 34-30-20-30 20 10-34-28-21 36-1z" fill="#f3d982"/>
+  <path d="M56 228h128v36H56zM70 208h20v20H70zm38-28h24v48h-24zm42 18h20v30h-20z" fill="#d8d0b1"/>
+  <text x="120" y="53" fill="#fff9e8" font-family="Georgia,serif" font-size="15" letter-spacing="3" text-anchor="middle">BOOK ONE</text>
+  <text x="120" y="286" fill="#fff9e8" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" text-anchor="middle">A NEW ADVENTURE</text>
+</svg>
