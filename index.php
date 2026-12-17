@@ -2,13 +2,13 @@
 $pageTitle = 'Harry Potter Books for Sale';
 
 $products = [
-    ['name' => "Harry Potter and the Sorcerer's Stone", 'cover' => 'assets/covers/book-1.svg', 'price' => 550, 'stock' => 12],
-    ['name' => 'Harry Potter and the Chamber of Secrets', 'cover' => 'assets/covers/book-2.svg', 'price' => 575, 'stock' => 8],
-    ['name' => 'Harry Potter and the Prisoner of Azkaban', 'cover' => 'assets/covers/book-3.svg', 'price' => 600, 'stock' => 5],
-    ['name' => 'Harry Potter and the Goblet of Fire', 'cover' => 'assets/covers/book-4.svg', 'price' => 650, 'stock' => 9],
-    ['name' => 'Harry Potter and the Order of the Phoenix', 'cover' => 'assets/covers/book-5.svg', 'price' => 700, 'stock' => 0],
-    ['name' => 'Harry Potter and the Half-Blood Prince', 'cover' => 'assets/covers/book-6.svg', 'price' => 675, 'stock' => 6],
-    ['name' => 'Harry Potter and the Deathly Hallows', 'cover' => 'assets/covers/book-7.svg', 'price' => 725, 'stock' => 11],
+    ['name' => "Harry Potter and the Sorcerer's Stone", 'isbn' => '9780590353427', 'price' => 550, 'stock' => 12],
+    ['name' => 'Harry Potter and the Chamber of Secrets', 'isbn' => '9780439064866', 'price' => 575, 'stock' => 8],
+    ['name' => 'Harry Potter and the Prisoner of Azkaban', 'isbn' => '9780439136358', 'price' => 600, 'stock' => 5],
+    ['name' => 'Harry Potter and the Goblet of Fire', 'isbn' => '9780439139595', 'price' => 650, 'stock' => 9],
+    ['name' => 'Harry Potter and the Order of the Phoenix', 'isbn' => '9780439358071', 'price' => 700, 'stock' => 0],
+    ['name' => 'Harry Potter and the Half-Blood Prince', 'isbn' => '9780439784542', 'price' => 675, 'stock' => 6],
+    ['name' => 'Harry Potter and the Deathly Hallows', 'isbn' => '9780545010221', 'price' => 725, 'stock' => 11],
 ];
 
 function formatPrice(float|int $amount): string
@@ -46,7 +46,7 @@ require __DIR__ . '/partials/header.php';
         </div>
 
         <div class="book-grid">
-            <?php foreach ($products as $index => $product): ?>
+            <?php foreach ($products as $product): ?>
                 <?php if ($product['stock'] === 0): ?>
                     <?php $availability = 'Out of Stock'; ?>
                     <?php $stockClass = 'out'; ?>
@@ -61,8 +61,9 @@ require __DIR__ . '/partials/header.php';
                 <article class="book-card">
                     <img
                         class="book-image"
-                        src="<?= htmlspecialchars($product['cover'], ENT_QUOTES, 'UTF-8') ?>"
-                        alt="Original illustrated cover for book <?= $index + 1 ?>"
+                        src="https://covers.openlibrary.org/b/isbn/<?= htmlspecialchars($product['isbn'], ENT_QUOTES, 'UTF-8') ?>-L.jpg?default=false"
+                        alt="Cover of <?= htmlspecialchars($product['name'], ENT_QUOTES, 'UTF-8') ?>"
+                        loading="lazy"
                     >
                     <div class="book-details">
                         <h3><?= htmlspecialchars($product['name'], ENT_QUOTES, 'UTF-8') ?></h3>

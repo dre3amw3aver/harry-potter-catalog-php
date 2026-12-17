@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
-  <rect width="240" height="320" fill="#355b50"/>
-  <rect x="12" y="12" width="216" height="296" rx="4" fill="none" stroke="#e4c978" stroke-width="2"/>
-  <path d="M120 105c-32-24-58-24-74-12v98c19-10 45-7 74 13 29-20 55-23 74-13V93c-16-12-42-12-74 12z" fill="#f0e2b9"/>
-  <path d="M120 105v99M68 119c16-5 30 0 40 7m-40 12c16-5 30 0 40 7m24-19c12-7 26-12 40-7m-40 26c12-7 26-12 40-7" fill="none" stroke="#6b765b" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="120" cy="72" r="4" fill="#f5d875"/><circle cx="80" cy="78" r="3" fill="#f5d875"/><circle cx="160" cy="78" r="3" fill="#f5d875"/>
-  <text x="120" y="48" fill="#fff9e8" font-family="Georgia,serif" font-size="15" letter-spacing="3" text-anchor="middle">BOOK TWO</text>
-  <text x="120" y="264" fill="#fff9e8" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" text-anchor="middle">A STORY UNFOLDS</text>
-</svg>

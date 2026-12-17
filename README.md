@@ -21,7 +21,7 @@ With XAMPP, place the folder in `htdocs` and visit `http://localhost/harry-potte
 - `index.php` — book data, formatting and summary functions, dynamic catalog rendering
 - `partials/header.php` and `partials/footer.php` — shared layout loaded with `require`
 - `assets/style.css` — responsive custom styling
-- `assets/covers/` — original illustrations for the seven book cards
+- Open Library cover images are loaded by ISBN and attributed in the footer.
 - `docs/` — static HTML and CSS copy for GitHub Pages
 
 The page uses original book descriptions and CSS-generated artwork; no images or JavaScript libraries are required.

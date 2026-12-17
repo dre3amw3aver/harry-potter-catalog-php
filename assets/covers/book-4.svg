@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="320" viewBox="0 0 240 320">
-  <rect width="240" height="320" fill="#783d3d"/>
-  <rect x="12" y="12" width="216" height="296" rx="4" fill="none" stroke="#e8c77a" stroke-width="2"/>
-  <path d="M88 115h64l-7 69c-2 17-12 27-25 27s-23-10-25-27z" fill="#e8c77a"/>
-  <path d="M88 128H70v12c0 20 12 30 29 30m53-42h18v12c0 20-12 30-29 30M112 212v20m16-20v20m-30 0h60" fill="none" stroke="#f8e9be" stroke-width="8" stroke-linecap="round"/>
-  <path d="m120 86 5 12 13 1-10 8 4 13-12-7-12 7 4-13-10-8 13-1z" fill="#fff0b7"/>
-  <text x="120" y="50" fill="#fff9e8" font-family="Georgia,serif" font-size="15" letter-spacing="3" text-anchor="middle">BOOK FOUR</text>
-  <text x="120" y="270" fill="#fff9e8" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" text-anchor="middle">A GRAND CHALLENGE</text>
-</svg>
