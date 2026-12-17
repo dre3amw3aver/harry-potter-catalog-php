@@ -23,3 +23,8 @@ With XAMPP, place the folder in `htdocs` and visit `http://localhost/harry-potte
 - `assets/style.css` — responsive custom styling
 
 The page uses original book descriptions and CSS-generated artwork; no images or JavaScript libraries are required.
+
+## Assignment screenshots
+
+1. Open <http://localhost:8000> and capture the browser window with the address bar visible as `screenshots/catalog.png`.
+2. Press **Ctrl+U** to open View Page Source, then capture the rendered HTML and source URL as `screenshots/page-source.png`. The source should contain regular HTML, not PHP code.
