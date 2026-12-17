@@ -1,6 +1,6 @@
-# Wizarding Supply Co. Catalog
+# The Wizarding Bookshop
 
-A server-rendered, Harry Potter-inspired PHP catalog built for a PHP fundamentals activity. Product cards come from an associative array; PHP formats the prices, calculates the inventory summary, and displays stock badges.
+A server-rendered, Harry Potter-inspired bookstore catalog built for a PHP fundamentals activity. Book cards come from a multidimensional associative array; PHP formats prices, calculates inventory value, and displays stock badges.
 
 ## Run locally
 
@@ -18,8 +18,8 @@ With XAMPP, place the folder in `htdocs` and visit `http://localhost/harry-potte
 
 ## Project files
 
-- `index.php` — product data, formatting and summary functions, dynamic catalog rendering
+- `index.php` — book data, formatting and summary functions, dynamic catalog rendering
 - `partials/header.php` and `partials/footer.php` — shared layout loaded with `require`
 - `assets/style.css` — responsive custom styling
 
-The page uses original product descriptions and CSS-generated artwork; no images or JavaScript libraries are required.
+The page uses original book descriptions and CSS-generated artwork; no images or JavaScript libraries are required.

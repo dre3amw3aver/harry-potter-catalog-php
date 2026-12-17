@@ -1,70 +1,70 @@
 <?php
-$pageTitle = 'The Wizarding Supply Co.';
+$pageTitle = 'The Wizarding Bookshop';
 
 $products = [
     [
-        'name' => 'House Pride Scarf',
-        'category' => 'Housewear',
-        'price' => 1290,
+        'name' => 'The Standard Book of Spells (Grade 1)',
+        'category' => 'Spellcraft',
+        'price' => 780,
         'stock' => 12,
-        'icon' => '🧣',
-        'description' => 'A soft, two-tone knit scarf for showing your house colors.',
+        'icon' => '📕',
+        'description' => 'A beginner-friendly guide to everyday charms and practical spellwork.',
     ],
     [
-        'name' => 'Feather Quill & Ink',
-        'category' => 'Writing',
-        'price' => 475,
+        'name' => 'Magical Drafts and Potions',
+        'category' => 'Potions',
+        'price' => 925,
         'stock' => 4,
-        'icon' => '🪶',
-        'description' => 'A feather quill with a bottle of midnight-blue writing ink.',
+        'icon' => '🧪',
+        'description' => 'A well-loved reference for readers curious about potion-making.',
     ],
     [
-        'name' => 'Pocket Potion Journal',
-        'category' => 'Books & Paper',
-        'price' => 680,
+        'name' => 'Fantastic Beasts and Where to Find Them',
+        'category' => 'Magical Creatures',
+        'price' => 1125,
         'stock' => 0,
-        'icon' => '📖',
-        'description' => 'A compact, embossed notebook for recipes and curious notes.',
+        'icon' => '🐉',
+        'description' => 'An illustrated field guide to the fascinating creatures of the wizarding world.',
     ],
     [
-        'name' => 'Moonlit Cauldron Mug',
-        'category' => 'Drinkware',
-        'price' => 890,
+        'name' => 'Quidditch Through the Ages',
+        'category' => 'Wizarding History',
+        'price' => 850,
         'stock' => 8,
-        'icon' => '☕',
-        'description' => 'A sturdy ceramic mug for a warm cup after a long day of study.',
+        'icon' => '📘',
+        'description' => 'A spirited history of the beloved broomstick sport and its traditions.',
     ],
     [
-        'name' => 'Owl Post Stationery Set',
-        'category' => 'Writing',
-        'price' => 540,
+        'name' => 'The Tales of Beedle the Bard',
+        'category' => 'Magical Tales',
+        'price' => 690,
         'stock' => 3,
-        'icon' => '✉️',
-        'description' => 'Cream writing paper, envelopes, and a sheet of wax seals.',
+        'icon' => '📗',
+        'description' => 'A collection of enchanting folk tales treasured by wizarding families.',
     ],
     [
-        'name' => 'Enchanted Wand Stand',
-        'category' => 'Desk & Display',
-        'price' => 1575,
+        'name' => 'A Beginner’s Guide to Transfiguration',
+        'category' => 'Spellcraft',
+        'price' => 1200,
         'stock' => 6,
         'icon' => '✨',
-        'description' => 'A carved wooden display stand for a treasured wand or keepsake.',
+        'description' => 'An approachable introduction to the art of magical transformation.',
     ],
     [
-        'name' => 'Starlight Bookmark',
-        'category' => 'Books & Paper',
-        'price' => 320,
+        'name' => 'Hogwarts: A History',
+        'category' => 'Wizarding History',
+        'price' => 1540,
         'stock' => 15,
-        'icon' => '🌙',
-        'description' => 'A brass-finish bookmark with a tiny dangling star charm.',
+        'icon' => '📙',
+        'description' => 'Explore the storied halls, traditions, and secrets of a famous wizarding school.',
     ],
     [
-        'name' => 'Dragonhide Pencil Case',
-        'category' => 'Desk & Display',
-        'price' => 760,
+        'name' => 'Advanced Potion-Making',
+        'category' => 'Potions',
+        'price' => 980,
         'stock' => 2,
-        'icon' => '🐉',
-        'description' => 'A roomy, textured case for quills, pencils, and small supplies.',
+        'icon' => '⚗️',
+        'description' => 'A detailed companion for experienced students of the potion-making arts.',
     ],
 ];
 
@@ -93,12 +93,12 @@ require __DIR__ . '/partials/header.php';
 <main class="page-shell">
     <section class="hero" aria-labelledby="page-heading">
         <div class="hero-copy">
-            <p class="eyebrow"><span class="sparkle">✦</span> A little magic for everyday life</p>
-            <h1 id="page-heading">Find your next<br><em>favourite</em> thing.</h1>
+            <p class="eyebrow"><span class="sparkle">✦</span> A little magic between the covers</p>
+            <h1 id="page-heading">Stories and spells<br>for <em>curious</em> readers.</h1>
             <p class="hero-description">
-                Thoughtful treasures for book lovers, curious minds, and witches and wizards in the making.
+                Browse beloved guides, magical histories, and enchanting tales from the wizarding world.
             </p>
-            <a class="shop-link" href="#catalog">Explore the collection <span aria-hidden="true">↓</span></a>
+            <a class="shop-link" href="#catalog">Browse the book shelves <span aria-hidden="true">↓</span></a>
         </div>
         <div class="hero-art" aria-hidden="true">
             <span class="orbit orbit-one"></span>
@@ -107,20 +107,20 @@ require __DIR__ . '/partials/header.php';
             <span class="hero-star star-one">✦</span>
             <span class="hero-star star-two">✧</span>
             <span class="hero-star star-three">✦</span>
-            <span class="hero-caption">made for<br>the curious</span>
+            <span class="hero-caption">open a book,<br>find a little magic</span>
         </div>
         <div class="hero-note">
             <span class="note-icon" aria-hidden="true">✧</span>
-            <span>Small wonders,<br>well chosen.</span>
+            <span>Good books,<br>grand adventures.</span>
         </div>
     </section>
 
     <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
         <div class="section-top">
             <div>
-                <p class="eyebrow section-eyebrow">The shop catalogue</p>
-                <h2 id="catalog-heading">Curiosities &amp; keepsakes</h2>
-                <p class="section-intro">A few useful things with a hint of enchantment.</p>
+                <p class="eyebrow section-eyebrow">The bookshop catalogue</p>
+                <h2 id="catalog-heading">Books for the magically minded</h2>
+                <p class="section-intro">Spellbooks, histories, and tales for every curious reader.</p>
             </div>
             <div class="inventory-summary" aria-label="Catalog summary">
                 <span class="summary-label">On the shelves</span>
@@ -166,7 +166,7 @@ require __DIR__ . '/partials/header.php';
 
     <aside class="closing-note">
         <span aria-hidden="true">✦</span>
-        <p>Everyday essentials, with a little room for wonder.</p>
+        <p>Turn the page. Let the magic begin.</p>
         <span aria-hidden="true">✦</span>
     </aside>
 </main>

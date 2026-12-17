@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#171d1b">
-    <meta name="description" content="A cozy, magical-inspired catalogue of thoughtful curiosities and keepsakes.">
+    <meta name="description" content="A cozy wizarding bookshop catalogue of spellbooks, histories, and magical tales.">
     <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +15,8 @@
     <header class="site-header">
         <a class="brand" href="./" aria-label="Wizarding Supply Co. home">
             <span class="brand-mark" aria-hidden="true">✦</span>
-            <span>WIZARDING<br><strong>SUPPLY CO.</strong></span>
+            <span>WIZARDING<br><strong>BOOKSHOP</strong></span>
         </a>
-        <span class="header-note">A curious little catalogue</span>
-        <a class="header-link" href="#catalog">Shop the edit <span aria-hidden="true">↗</span></a>
+        <span class="header-note">A curious little bookshop</span>
+        <a class="header-link" href="#catalog">Browse the shelves <span aria-hidden="true">↗</span></a>
     </header>
